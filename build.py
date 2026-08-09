@@ -659,7 +659,7 @@ tbody tr:hover td{ background:var(--surface-2); }
         <p class="stat-value" id="statAvgAge">__AVG_AGE__</p>
       </div>
       <div class="stat navy">
-        <p class="stat-label">Future IAP Potential</p>
+        <p class="stat-label">Future IAP Rollovers</p>
         <p class="stat-value" id="statRolloverPotential">$__ROLLOVER_POTENTIAL__</p>
         <p class="stat-caption" id="statRolloverCaption">__CLIENT_COUNT__ clients &times; $__ROLLOVER_PER_CLIENT__, phased in as each turns __RETIREMENT_AGE__</p>
       </div>

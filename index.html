@@ -478,25 +478,25 @@ tbody tr:hover td{ background:var(--surface-2); }
 
   <header>
     <h1 class="masthead" id="revealTrigger" role="button" tabindex="0" aria-expanded="false">Webinar Funnel</h1>
-    
+    <p class="source-note">Won, account size &amp; book-of-business numbers synced from Client View Table .xlsx on 2026-08-09</p>
   </header>
 
   <div class="stats">
     <div class="stat navy">
       <p class="stat-label">Total Won</p>
-      <p class="stat-value" id="statRevenue">$125,605</p>
+      <p class="stat-value" id="statRevenue">$6,937,440</p>
     </div>
     <div class="stat navy">
       <p class="stat-label">New Accounts</p>
-      <p class="stat-value" id="statWon">51</p>
+      <p class="stat-value" id="statWon">63</p>
     </div>
     <div class="stat navy">
       <p class="stat-label">Avg Acct Size</p>
-      <p class="stat-value" id="statAvgAccount">$2,463</p>
+      <p class="stat-value" id="statAvgAccount">$110,118</p>
     </div>
     <div class="stat green">
       <p class="stat-label">Close Rate</p>
-      <p class="stat-value" id="statCloseRate">42%</p>
+      <p class="stat-value" id="statCloseRate">52%</p>
     </div>
   </div>
 
@@ -546,8 +546,8 @@ tbody tr:hover td{ background:var(--surface-2); }
       <p class="section-label">Call Outcomes</p>
 
       <div class="control">
-        <label class="control-label" for="won">Won<span class="sync-tag"></span></label>
-        <div class="input-wrap "><input type="text" inputmode="numeric" id="won" value="51"></div>
+        <label class="control-label" for="won">Won<span class="sync-tag"> synced</span></label>
+        <div class="input-wrap synced"><input type="text" inputmode="numeric" id="won" value="63"></div>
       </div>
       <div class="control">
         <label class="control-label" for="active">Active</label>
@@ -566,10 +566,10 @@ tbody tr:hover td{ background:var(--surface-2); }
       <p class="section-label">Revenue</p>
 
       <div class="control">
-        <label class="control-label" for="accountSize">Total account size won<span class="sync-tag"></span></label>
-        <div class="input-wrap ">
+        <label class="control-label" for="accountSize">Total account size won<span class="sync-tag"> synced</span></label>
+        <div class="input-wrap synced">
           <span class="input-affix">$</span>
-          <input type="text" inputmode="numeric" id="accountSize" value="125,605">
+          <input type="text" inputmode="numeric" id="accountSize" value="6,937,440">
         </div>
       </div>
 
@@ -577,7 +577,7 @@ tbody tr:hover td{ background:var(--surface-2); }
     </div>
 
     <div class="funnel-card">
-      <div class="date-rail"><span id="dateLabel">as of 6/13/26</span></div>
+      <div class="date-rail"><span id="dateLabel">as of 8/9/26</span></div>
       <div class="funnel-body">
         <p class="top-label" id="topLabel">28,773 Invites Sent</p>
         <div class="chain">
@@ -602,9 +602,9 @@ tbody tr:hover td{ background:var(--surface-2); }
                 <div class="branch-row">
                   <div class="branch-child">
                     <div class="won-column">
-                      <div class="pill small mid-teal" id="pillWon"><span class="pct">42%</span><span class="label">51 | Won</span></div>
+                      <div class="pill small mid-teal" id="pillWon"><span class="pct">52%</span><span class="label">63 | Won</span></div>
                       <div class="connector"></div>
-                      <div class="pill navy final" id="pillFinal"><span class="label">$125,605</span></div>
+                      <div class="pill navy final" id="pillFinal"><span class="label">$6,937,440</span></div>
                     </div>
                   </div>
                   <div class="branch-child">
@@ -633,16 +633,16 @@ tbody tr:hover td{ background:var(--surface-2); }
     <div class="stats">
       <div class="stat navy">
         <p class="stat-label">Webinar Revenue</p>
-        <p class="stat-value" id="statWebinarRevenue">—</p>
+        <p class="stat-value" id="statWebinarRevenue">$83,864</p>
       </div>
       <div class="stat navy">
         <p class="stat-label">Avg Client Age</p>
-        <p class="stat-value" id="statAvgAge">—</p>
+        <p class="stat-value" id="statAvgAge">51</p>
       </div>
       <div class="stat navy">
-        <p class="stat-label">Future IAP Potential</p>
-        <p class="stat-value" id="statRolloverPotential">$0</p>
-        <p class="stat-caption" id="statRolloverCaption">0 clients &times; $150,000, phased in as each turns 60</p>
+        <p class="stat-label">Future IAP Rollovers</p>
+        <p class="stat-value" id="statRolloverPotential">$9,450,000</p>
+        <p class="stat-caption" id="statRolloverCaption">63 clients &times; $150,000, phased in as each turns 60</p>
       </div>
     </div>
 
@@ -688,7 +688,7 @@ tbody tr:hover td{ background:var(--surface-2); }
 </div>
 
 <script>
-const DEFAULTS = {"date": "2026-06-13", "invitesSent": "28,773", "emailsOpened": "25,033", "registered": "893", "attended": "617", "booked": "141", "noShow": "20", "won": "51", "active": "27", "goneCold": "28", "declined": "15", "accountSize": "125,605", "totalRevenueLtm": null, "avgClientAge": null, "clientAges": [], "marketGrowthPct": 6.0, "retirementAge": 60, "accountSizeAtSync": 125605};
+const DEFAULTS = {"date": "2026-06-13", "invitesSent": "28,773", "emailsOpened": "25,033", "registered": "893", "attended": "617", "booked": "141", "noShow": "20", "won": "63", "active": "27", "goneCold": "28", "declined": "15", "accountSize": "6,937,440", "totalRevenueLtm": 83863.98, "avgClientAge": 51.2, "clientAges": [56, 63, 56, 51, 60, 61, 46, 71, 53, 51, 56, 46, 68, 51, 60, 58, 55, 43, 62, 66, 36, 54, 60, 57, 48, 57, 54, 53, 62, 43, 29, 45, 31, 64, 50, 48, 48, 44, 42, 68, 51, 61, 51, 56, 32, 28, 36, 52, 63, 50, 23, 51, 58, 33, 32, 46, 48, 27, 67, 56, 45, 63, 68], "marketGrowthPct": 6.0, "retirementAge": 60, "accountSizeAtSync": 6937440.06};
 
 const els = {
   date: document.getElementById('date'),
